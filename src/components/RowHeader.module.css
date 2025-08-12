@@ -1,0 +1,43 @@
+.rowHeader {
+  width: 90px;
+  height: 36px;
+  background: var(--color-surface);
+  border-right: 2px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border-light);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--spacing-md);
+  font-weight: 600;
+  font-size: 13px;
+  position: sticky;
+  left: 0;
+  z-index: 15;
+  color: var(--color-text);
+  transition: background-color var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.rowHeader.highlighted {
+  background: var(--color-focus-bg);
+  box-shadow: inset 3px 0 0 var(--color-accent);
+}
+
+.rowHeader:hover {
+  background: var(--color-surface-hover);
+}
+
+.rowNumber {
+  font-variant-numeric: tabular-nums;
+}
+
+.buttonContainer {
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+  display: flex;
+  gap: var(--spacing-xs);
+}
+
+.rowHeader:hover .buttonContainer {
+  opacity: 1;
+}

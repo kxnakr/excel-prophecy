@@ -1,0 +1,42 @@
+.addBtn {
+  border: none;
+  background: transparent;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition: all var(--transition-fast);
+  opacity: 0.6;
+}
+
+.addBtn:hover {
+  background: var(--color-surface);
+  color: var(--color-accent);
+  opacity: 1;
+}
+
+.addBtn:active {
+  background: var(--color-surface-hover);
+}
+
+.addBtn:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.medium {
+  width: 18px;
+  height: 18px;
+}
+
+.small {
+  width: 16px;
+  height: 16px;
+}
+
+.icon {
+  pointer-events: none;
+}

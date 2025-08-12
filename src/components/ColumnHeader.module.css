@@ -1,0 +1,90 @@
+.columnHeader {
+  width: 140px;
+  height: 40px;
+  background: var(--color-surface);
+  border-right: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-sm);
+  flex-shrink: 0;
+  transition: background-color var(--transition-fast);
+}
+
+.columnHeader.highlighted {
+  background: var(--color-focus-bg);
+  border-top: 3px solid var(--color-accent);
+}
+
+.columnHeader:hover {
+  background: var(--color-surface-hover);
+}
+
+.headerContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: var(--spacing-xs);
+}
+
+.rightControls {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.sortable {
+  cursor: pointer;
+  user-select: none;
+  font-weight: 600;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  color: var(--color-text);
+  padding: var(--spacing-xs);
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+  background: transparent;
+  border: none;
+}
+
+.sortable:hover {
+  background: var(--color-background);
+  color: var(--color-accent);
+  box-shadow: var(--shadow-sm);
+}
+
+.sortable:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.sortIndicator {
+  color: var(--color-accent);
+  display: flex;
+  align-items: center;
+  opacity: 1;
+  transition: all var(--transition-fast);
+  cursor: pointer;
+  padding: 2px;
+  border-radius: var(--radius-sm);
+  min-width: 16px;
+  min-height: 16px;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  font-family: inherit;
+}
+
+.sortIndicator:hover {
+  background: var(--color-surface);
+}
+
+.sortHidden {
+  opacity: 0.3;
+}
+
+.sortIndicator:hover .sortHidden {
+  opacity: 0.6;
+}
